@@ -12,7 +12,7 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 Golden Gate uses TrueNAS Community Edition 25.04.2.6 as its primary source
 baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
-control. **Golden Gate 26.1.2 is the current Community release.**
+control. **Golden Gate 26.1.3 is the current Community release.**
 
 [![Release](https://img.shields.io/badge/release-26.1.2-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.2)
 
@@ -65,14 +65,15 @@ For remote access to Golden Gate, choose a third-party option:
 25.04 certificate-authority workflow, Netdata-backed reporting, and an optional
 Nextcloud install profile with a Debian 13 base.
 
-For most people, the free edition should be more than sufficient for
-everyday NAS work: storage and snapshots, file sharing, applications, and virtual
-machines.
+The free Community edition should be more than sufficient as a complete,
+unlimited and sovereign NAS solution: storage and snapshots, file sharing,
+applications, and virtual machines, with no arbitrary feature gatesnand a
+turnkey appliance for hosting Nextcloud.
 
-Please consider being a supporter for CAD 139 (~USD 99).
-
-The *Planet Forbidden* column describes an in-development edition, not a
-published installer.
+Please consider being a supporter for CAD 139 (~USD 99). The *Planet Forbidden*
+column describes an in-development edition that adds an illustrative 7,829 lines
+of middleware and 12,591 lines of WebUI code, and is available as a one-time
+purchase for CAD 349 (~USD 249).
 
 | Capability | TrueNAS Community 25.04 | Community<br>+ HexOS | Golden Gate | Golden Gate<br>*Planet Forbidden* |
 | --- | --- | --- | --- | --- |
