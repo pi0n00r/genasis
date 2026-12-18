@@ -14,7 +14,7 @@ baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
 control. **Golden Gate 26.1.3 is the current Community release.**
 
-[![Release](https://img.shields.io/badge/release-26.1.2-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.2)
+[![Release](https://img.shields.io/badge/release-26.1.3-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.3)
 
 [Status](#golden-gate-status) | [Edition comparison](#edition-comparison) | [Components](#components) | [Quick start](#quick-start) | [Nextcloud integration](#nextcloud-integration) | [License](#license)
 
@@ -30,13 +30,14 @@ optional component. Each component keeps its own upstream history and license.
 
 | Item | Current state |
 | --- | --- |
-| Published release | [`26.1.2` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.2), installer and source |
+| Published release | [`26.1.3` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.3), installer and source |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 
-Golden Gate 26.1.2 includes the Kubernetes migration cleanup, OpenZFS
+Golden Gate 26.1.3 includes the Kubernetes migration cleanup, OpenZFS
 2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
-base. *Planet Forbidden* is a production-stable, in-development edition.
+base. *Planet Forbidden* is the production-ready advanced edition, available
+through Transcend Spectrum.
 
 ## Edition comparison
 
@@ -67,13 +68,15 @@ Nextcloud install profile with a Debian 13 base.
 
 The free Community edition should be more than sufficient as a complete,
 unlimited and sovereign NAS solution: storage and snapshots, file sharing,
-applications, and virtual machines, with no arbitrary feature gatesnand a
+applications, and virtual machines, with no arbitrary feature gates and a
 turnkey appliance for hosting Nextcloud.
 
 Please consider being a supporter for CAD 139 (~USD 99). The *Planet Forbidden*
-column describes an in-development edition that adds an illustrative 7,829 lines
-of middleware and 12,591 lines of WebUI code, and is available as a one-time
-purchase for CAD 349 (~USD 249).
+column describes the production-ready advanced edition, available for a one-time
+CAD 349 purchase (marketed as US$249) through the
+[official geNASis page](https://www.transcendspectrum.com/genasis-golden-gate/).
+An illustrative comparison of selected source snapshots shows 7,829 added diff
+lines in middleware files and 12,591 in WebUI files.
 
 | Capability | TrueNAS Community 25.04 | Community<br>+ HexOS | Golden Gate | Golden Gate<br>*Planet Forbidden* |
 | --- | --- | --- | --- | --- |
@@ -96,7 +99,7 @@ purchase for CAD 349 (~USD 249).
 | HA peer alerts | ✗ | ✗ | ✗ | ✗ |
 | NVMe over Fabrics (TCP/RDMA) | ✗ | ✗ | ✗ | ✓ |
 | Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free third-party<sup>*</sup> | Free third-party<sup>*</sup> |
-| Price | Free | US$299 | Free | US$249 planned |
+| Price | Free | US$299 | Free | CAD 349 (marketed as US$249) |
 
 [^rdma-cards]: Requires RDMA-capable adapters at both the NAS and client. Examples are NVIDIA [ConnectX-4 Lx EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-4-lx-en-card.pdf) and [ConnectX-5 EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-5-en-card.pdf) (RoCE). Match port type, speed, and cabling at both ends.
 
@@ -106,7 +109,7 @@ purchase for CAD 349 (~USD 249).
 
 \* Free third-party remote-access options include [NetBird](https://docs.netbird.io/get-started/install/truenas), [Tailscale](https://tailscale.com/pricing/), [Headscale](https://headscale.net/stable/usage/getting-started/), and [Pangolin](https://docs.pangolin.net/about/pangolin-cloud-vs-self-hosted). Free plans or self-hosted software are available; hosting and network costs may apply.
 
-The *Planet Forbidden* edition is unpublished. In the matrix, ✓ means included and ✗ means absent. Upstream's
+In the matrix, ✓ means included and ✗ means absent. Upstream's
 [25.10 release notes](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalereleasenotes/)
 record the later removal of certificate-authority functionality; its
 [25.04 SED documentation](https://www.truenas.com/docs/scale/25.04/scaleuireference/systemsettings/advancedsettingsscreen/)
@@ -122,7 +125,7 @@ distinguishes Community command-line access from Enterprise web controls.
 | [Installer](https://github.com/pi0n00r/truenas-installer) | Installation paths, including the optional Nextcloud setting; its exact commit is pinned by the build recipe. |
 | [Container recipes](https://github.com/pi0n00r/containers) | Optional application recipes. This submodule is separate from the installer image. |
 
-The build recipe's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/73ab80c14615d5064495fcb0a179dcfd1c9e76f0/conf/fork-source-lock.toml)
+The build recipe's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/0c7c9d66c71ff95f512a5d50990ccc4b47d5b204/conf/fork-source-lock.toml)
 records modified component revisions. Its shipped source manifest and
 revision check cover the other package sources. The two submodule commits in
 this repository are the top-level checkpoint; changing either requires an
@@ -130,11 +133,11 @@ explicit commit here.
 
 ## Quick start
 
-Download both ISO parts from the [26.1.2 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.2), then join and verify them:
+Download both ISO parts and the checksum file from the [26.1.3 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.3), then join and verify them:
 
 ```sh
-cat genasis-goldengate-26.1.2.iso.part00 genasis-goldengate-26.1.2.iso.part01 > genasis-goldengate-26.1.2.iso
-printf "%s  %s\n" 00eddfa7f5a74cb94235be82e839efd167e07ff32e72dbfe7240585db821e5b8 genasis-goldengate-26.1.2.iso | sha256sum -c -
+cat genasis-goldengate-26.1.3.iso.part00 genasis-goldengate-26.1.3.iso.part01 > genasis-goldengate-26.1.3.iso
+grep "  genasis-goldengate-26.1.3.iso$" genasis-goldengate-26.1.3-SHA256SUMS.txt | sha256sum -c -
 ```
 
 The source build instructions follow.
@@ -143,12 +146,12 @@ The public ISO is the standard build. Supporters may request a CPU-optimized
 build from a limited selection, subject to hardware compatibility.
 
 Use a disposable Debian build VM. First read the
-[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/73ab80c14615d5064495fcb0a179dcfd1c9e76f0/README.md#build-environment), then:
+[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/0c7c9d66c71ff95f512a5d50990ccc4b47d5b204/README.md#build-environment), then:
 
 ```sh
 git clone https://github.com/pi0n00r/genasis.git
 cd genasis
-git checkout 26.1.2
+git checkout 26.1.3
 make checkout
 make verify
 ```
@@ -157,7 +160,7 @@ make verify
 verify` checks that the submodules are at their recorded commits, then checks
 the build recipe's fork payload and source revisions. Build commands and
 resource requirements are documented in the
-[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/73ab80c14615d5064495fcb0a179dcfd1c9e76f0/README.md#build-environment). No pool feature upgrade
+[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/0c7c9d66c71ff95f512a5d50990ccc4b47d5b204/README.md#build-environment). No pool feature upgrade
 is part of this workflow.
 
 ## Nextcloud integration
