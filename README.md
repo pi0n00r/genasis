@@ -30,15 +30,26 @@ optional component. Each component keeps its own upstream history and license.
 
 | Item | Current state |
 | --- | --- |
-| Published release | [`26.1.4` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.4), installer and source |
+| Community release | [`26.1.4` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.4), installer and source |
+| Planet Forbidden release | **26.2.4**, available through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/); checkout is open |
+| Next Planet Forbidden maintenance release | **26.2.5 — unreleased**; see [draft release notes](RELEASE-NOTES-26.2.5.md) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 
 Golden Gate 26.1.4 includes the Kubernetes migration cleanup, OpenZFS
 2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
 base. This maintenance release corrects the blank System > Shell terminal.
-*Planet Forbidden* is the production-ready advanced edition, available
-through Transcend Spectrum.
+*Planet Forbidden* 26.2.4 is available through
+[Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
+for CAD 349 plus applicable tax. Its matching Corresponding Source, build
+instructions, licences and notices are provided at no additional charge.
+Paid installer images are delivered separately from GitHub.
+
+**26.2.4 known issue:** Update confirmation helptext and translations retain
+inherited vendor wording, including “both TrueNAS Controllers”. A broader
+branding audit and correction are in progress for **26.2.5**. Required upstream
+copyright and licence notices are retained. Version 26.2.5 is not released;
+current purchases continue to receive 26.2.4.
 
 ## Edition comparison
 
