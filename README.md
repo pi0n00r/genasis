@@ -38,8 +38,9 @@ optional component. Each component keeps its own upstream history and license.
 Golden Gate 26.1.4 includes the Kubernetes migration cleanup, OpenZFS
 2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
 base. This maintenance release corrects the blank System > Shell terminal.
-*Planet Forbidden* is the production-ready advanced edition. Its image does
-not bundle NVIDIA proprietary drivers.
+*Planet Forbidden* is the production-ready advanced edition. It includes
+the NVIDIA 580.173.02 extension with open kernel modules and the matching
+driver payload.
 Current purchase availability is shown on the Transcend Spectrum page.
 
 ## Edition comparison
