@@ -15,8 +15,10 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 | [`26.0.2`](https://github.com/pi0n00r/genasis/releases/tag/26.0.2) | First installer; Linux 6.12.113, OpenZFS 2.3.9, Kubernetes migration cleanup | Source release; installer asset withdrawn |
 | [`26.1.0`](https://github.com/pi0n00r/genasis/releases/tag/26.1.0) | Community edition; Debian 13 operating-system base, NFS over RDMA | Source release; installer asset withdrawn |
 | [`26.1.1`](https://github.com/pi0n00r/genasis/releases/tag/26.1.1) | Golden Gate bug fixes | Source and installer release; see ACL erratum |
-| [`26.1.2`](https://github.com/pi0n00r/genasis/releases/tag/26.1.2) | Corrected Nextcloud rsync ACL handling | Current Community source and installer release |
-| `26.2.0` | <em>Planet Forbidden</em> Edition; OpenZFS 2.4.5; carries forward the 26.1 baseline. The [edition comparison](README.md#edition-comparison) identifies capabilities included or absent. | In development; no installer published |
+| [`26.1.2`](https://github.com/pi0n00r/genasis/releases/tag/26.1.2) | Corrected Nextcloud rsync ACL handling | Superseded Community release |
+| [`26.1.3`](https://github.com/pi0n00r/genasis/releases/tag/26.1.3) | Added local supporter receipt verification | Superseded Community release |
+| [`26.1.4`](https://github.com/pi0n00r/genasis/releases/tag/26.1.4) | Corrected the System > Shell terminal | Current Community source and installer release |
+| [`26.2.3`](https://github.com/pi0n00r/genasis/releases/tag/26.2.3) | <em>Planet Forbidden</em> Edition; OpenZFS 2.4.5; corrected the System > Shell terminal | Source release; installer distributed separately |
 
 ## Versioning
 
