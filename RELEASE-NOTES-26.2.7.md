@@ -7,9 +7,14 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 
 # Golden Gate 26.2.7 — Planet Forbidden
 
-**Draft release notes.** The 26.2.7 installer is being prepared and is not yet
-available. These notes will be finalized against the accepted image and its
-matching Corresponding Source.
+**Available through Transcend Spectrum.** The current Planet Forbidden delivery is 26.2.7.
+
+## Known issue: FTP
+
+FTP may fail to start: bundled ProFTPD 1.3.8c rejects the generated
+`TimeoutNoTransfer 300` directive. This was observed with FTP enabled on an
+upgraded system. A template correction is in progress; FTP operation is not
+verified for this release. Checkout remains open.
 
 ## Maintenance changes
 
@@ -24,25 +29,24 @@ matching Corresponding Source.
 - Check the generated packages and assembled installer for the expected
   administrator identity and branding before release.
 
-These are source changes in the current candidate, not a claim that an
-installer has passed boot and upgrade checks. No new pool feature flags are
-enabled by this maintenance update.
+No new pool feature flags are enabled by this maintenance update.
 
 ## Distribution
 
-The Planet Forbidden installer is delivered through Transcend Spectrum when
-available. Its matching Corresponding Source, build and installation scripts,
+The Planet Forbidden installer is delivered through Transcend Spectrum. Its matching Corresponding Source, build and installation scripts,
 licences, and notices are provided at no additional charge. Existing supporter
 and Planet Forbidden receipts remain valid.
 
-The final ISO and update filenames, SHA-256 checksums, source revision, and
-Corresponding Source download will be added after the accepted build.
+ISO SHA-256: `8ebb8894637d5910961dcb52ca3de767690380e14e9082caeb81b6a159e3523c`.
+
+[Corresponding Source](https://licensing.transcendspectrum.com/source/6bbc3bd1dbc3085ea879e6674c1092b49aba68e2be7b005018e3b6f53de27b79/genasis-26.2.7-corresponding-source-buyer.tar.zst),
+SHA-256: `6bbc3bd1dbc3085ea879e6674c1092b49aba68e2be7b005018e3b6f53de27b79`.
 
 ## Recent versions
 
 - **26.2.5:** [Source-only maintenance release][source-2625]; no installer
   was published.
-- **26.2.4:** Most recent Planet Forbidden installer. Its Update help text and
+- **26.2.4:** Previous Planet Forbidden installer. Its Update help text and
   translations retain inherited vendor wording.
 - **26.1.6:** Current free [Community release][community-2616].
 
