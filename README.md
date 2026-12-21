@@ -98,20 +98,16 @@ lines in middleware files and 12,591 in WebUI files.
 | Certificate authority | ✓ | ✓ | ✓ | ✓ |
 | Netdata-backed reporting | ✓ | ✓ | ✓ | ✓ |
 | SED command-line management | ✓ | ✓ | ✓ | ✓ |
-| SED web controls | ✗ | ✗ | ✓ | ✓ |
+| SED password settings in web interface[^sed-web] | ✗ | ✗ | ✓ | ✓ |
 | Nextcloud-oriented install option | ✗ | ✗ | ✓ | ✓ |
 | NFS over RDMA[^rdma-cards] | ✗ | ✗ | ✓ | ✓ |
 | Fibre Channel | ✗ | ✗ | ✗ | ✓ |
-| KMIP key management | ✗ | ✗ | ✗ | ✗ |
 | JBOF shelf management | ✗ | ✗ | ✗ | ✓ |
-| Model-specific enclosure and drive-bay controls | ✗ | ✗ | ✗ | ✗ |
-| HA failover and peer sync | ✗ | ✗ | ✗ | ✗ |
-| HA fencing and virtual IPs | ✗ | ✗ | ✗ | ✗ |
-| HA enclosure and drive-bay mapping | ✗ | ✗ | ✗ | ✗ |
-| HA peer alerts | ✗ | ✗ | ✗ | ✗ |
 | NVMe over Fabrics (TCP/RDMA) | ✗ | ✗ | ✗ | ✓ |
 | Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free third-party<sup>*</sup> | Free third-party<sup>*</sup> |
 | Price | Free | US$299 | Free | CAD 349 (marketed as US$249) |
+
+[^sed-web]: Global SED password and ATA security-user settings, plus per-disk password and clear-password fields. Requires compatible self-encrypting drives; this does not imply support for every drive or all hardware-encryption operations.
 
 [^rdma-cards]: Requires RDMA-capable adapters at both the NAS and client. Examples are NVIDIA [ConnectX-4 Lx EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-4-lx-en-card.pdf) and [ConnectX-5 EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-5-en-card.pdf) (RoCE). Match port type, speed, and cabling at both ends.
 
