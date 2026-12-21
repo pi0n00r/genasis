@@ -21,7 +21,7 @@ control. **Golden Gate 26.1.6 is the current Community release.**
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
 Required upstream copyright and licence notices are retained. See the
-version-specific known issue below for Planet Forbidden 26.2.4.
+26.2.4 known issue below for the current Planet Forbidden installer.
 
 This repository connects the build recipe with the source components needed to
 assemble Golden Gate. The container recipes are included as a separate,
@@ -32,8 +32,9 @@ optional component. Each component keeps its own upstream history and license.
 | Item | Current state |
 | --- | --- |
 | Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), installer and source |
-| Planet Forbidden release | **26.2.4**, available through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/); checkout is open |
-| Next Planet Forbidden maintenance release | **26.2.5 — unreleased**; see [draft release notes](RELEASE-NOTES-26.2.5.md) |
+| Planet Forbidden installer | **26.2.4**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
+| Planet Forbidden source | [**26.2.5**](https://github.com/pi0n00r/genasis/releases/tag/26.2.5) is source only; no installer was published for that version |
+| Next Planet Forbidden installer | **26.2.7** is being prepared; see the [draft release notes](RELEASE-NOTES-26.2.7.md) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
@@ -51,11 +52,12 @@ for CAD 349 plus applicable tax. Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
 
-**26.2.4 known issue:** Update confirmation helptext and translations retain
-inherited vendor wording, including “both TrueNAS Controllers”. A broader
-branding audit and correction are in progress for **26.2.5**. Required upstream
-copyright and licence notices are retained. Version 26.2.5 is not released;
-current purchases continue to receive 26.2.4.
+**26.2.4 known issue:** Update confirmation help text and translations retain
+inherited vendor wording, including “both TrueNAS Controllers”. The
+[26.2.5 source release](https://github.com/pi0n00r/genasis/releases/tag/26.2.5)
+contains initial corrections but no installer. The 26.2.7 installer is in
+preparation; its [draft notes](RELEASE-NOTES-26.2.7.md) describe the intended
+maintenance changes. Required upstream copyright and licence notices remain.
 
 ## Edition comparison
 
