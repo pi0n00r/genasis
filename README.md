@@ -143,6 +143,27 @@ revision check cover the other package sources. The two submodule commits in
 this repository are the top-level checkpoint; changing either requires an
 explicit commit here.
 
+## Community contributions
+
+**Community bug reports and pull requests are welcome, including fixes for
+Golden Gate 26.1.x.** Help us reproduce a problem, improve documentation, or
+contribute a focused fix.
+
+- [Report a bug](https://github.com/pi0n00r/genasis/issues/new) with the exact
+  release, relevant hardware, reproduction steps, and expected versus actual
+  behaviour. Remove passwords, keys, and personal information from logs.
+- Submit code fixes to the relevant [component repository](#components);
+  documentation fixes for this repository can be submitted as
+  [pull requests here](https://github.com/pi0n00r/genasis/compare). State the
+  affected release and include the checks or tests used to verify the fix.
+- If you are unsure where a fix belongs, open an issue here first.
+
+**26.1.6 remains the final planned, immutable 26.1.x release.** Community fixes
+may be reviewed and retained in source, and applied to 26.2 where relevant;
+accepting a contribution does not promise another 26.1 maintenance image.
+A newly discovered serious security exploit may warrant a separately numbered
+emergency release. Published images will not be silently replaced.
+
 ## Quick start
 
 Download both ISO parts and the checksum file from the [26.1.6 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), then join and verify them:
