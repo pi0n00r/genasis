@@ -7,7 +7,7 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 
 # Golden Gate 26.2.7 — Planet Forbidden
 
-**Available through Transcend Spectrum.** The current Planet Forbidden delivery is 26.2.7.
+**Superseded by [26.2.8](RELEASE-NOTES-26.2.8.md).** Existing 26.2.7 image identifiers remain unchanged.
 
 ## Known issue: FTP
 
@@ -15,8 +15,8 @@ FTP may fail to start because the generated ProFTPD configuration omits
 `LoadModule mod_xfer.c`, leaving transfer directives such as
 `TimeoutNoTransfer 300` unavailable. Adding the module load to a temporary
 configuration passed the configuration check on a disposable installed system.
-The source fix is being built for 26.2.8; no corrected image is released yet.
-FTP operation is not verified for 26.2.7. Checkout remains open.
+This is fixed in 26.2.8 by loading `mod_xfer` before the transfer directives.
+FTP operation is not verified for 26.2.7; use 26.2.8 for the correction.
 
 ## Maintenance changes
 

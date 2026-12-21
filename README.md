@@ -32,9 +32,9 @@ optional component. Each component keeps its own upstream history and license.
 | Item | Current state |
 | --- | --- |
 | Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), installer and source |
-| Planet Forbidden installer | **26.2.4**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
-| Planet Forbidden source | [**26.2.5**](https://github.com/pi0n00r/genasis/releases/tag/26.2.5) is source only; no installer was published for that version |
-| Next Planet Forbidden installer | **26.2.7** is being prepared; see the [draft release notes](RELEASE-NOTES-26.2.7.md) |
+| Planet Forbidden installer | **26.2.8**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
+| Earlier Planet Forbidden source release | [**26.2.5**](https://github.com/pi0n00r/genasis/releases/tag/26.2.5) is source only; no installer was published for that version |
+| Current Planet Forbidden maintenance notes | [**26.2.8: FTP startup correction**](RELEASE-NOTES-26.2.8.md) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
@@ -46,18 +46,13 @@ interface branding, and Incus appliance identity. It is the **final planned
 26.1.x release**; a newly discovered serious security exploit may warrant a
 separately numbered emergency release. Published release images remain immutable.
 
-*Planet Forbidden* 26.2.4 is available through
+*Planet Forbidden* 26.2.8 is available through
 [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
 for CAD 349 plus applicable tax. Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
 
-**26.2.4 known issue:** Update confirmation help text and translations retain
-inherited vendor wording, including “both TrueNAS Controllers”. The
-[26.2.5 source release](https://github.com/pi0n00r/genasis/releases/tag/26.2.5)
-contains initial corrections but no installer. The 26.2.7 installer is in
-preparation; its [draft notes](RELEASE-NOTES-26.2.7.md) describe the intended
-maintenance changes. Required upstream copyright and licence notices remain.
+**Maintenance:** 26.2.7 corrected inherited interface wording and console administrator handling. 26.2.8 fixes FTP startup by loading ProFTPD's required transfer module before its transfer directives. See the [26.2.8 release notes](RELEASE-NOTES-26.2.8.md). Required upstream copyright and licence notices remain.
 
 ## Edition comparison
 
