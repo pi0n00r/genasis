@@ -11,10 +11,12 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 
 ## Known issue: FTP
 
-FTP may fail to start: bundled ProFTPD 1.3.8c rejects the generated
-`TimeoutNoTransfer 300` directive. This was observed with FTP enabled on an
-upgraded system. A template correction is in progress; FTP operation is not
-verified for this release. Checkout remains open.
+FTP may fail to start because the generated ProFTPD configuration omits
+`LoadModule mod_xfer.c`, leaving transfer directives such as
+`TimeoutNoTransfer 300` unavailable. Adding the module load to a temporary
+configuration passed the configuration check on a disposable installed system.
+The source fix is being built for 26.2.8; no corrected image is released yet.
+FTP operation is not verified for 26.2.7. Checkout remains open.
 
 ## Maintenance changes
 
