@@ -53,7 +53,11 @@ for CAD 349 plus applicable tax. Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
 
-**Maintenance:** 26.2.7 corrected inherited interface wording and console administrator handling. 26.2.8 fixes FTP startup by loading ProFTPD's required transfer module before its transfer directives. See the [26.2.8 release notes](RELEASE-NOTES-26.2.8.md). Required upstream copyright and licence notices remain.
+**Maintenance:** 26.2.7 corrected inherited interface wording and console
+administrator handling. 26.2.8 fixes FTP startup by loading ProFTPD's required
+transfer module before its transfer directives. See the
+[26.2.8 release notes](RELEASE-NOTES-26.2.8.md). Required upstream copyright
+and licence notices remain.
 
 ## Edition comparison
 
