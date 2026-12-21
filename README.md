@@ -1,6 +1,5 @@
 <!--
 AI-NOTICE:Schema-Version=0.1
-AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 AI-NOTICE:License=AGPL-3.0-or-later
 AI-NOTICE:Project=geNASis
 AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
@@ -13,15 +12,16 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 Golden Gate uses TrueNAS Community Edition 25.04.2.6 as its primary source
 baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
-control. **Golden Gate 26.1.2 is available as source and an installer image.**
+control. **Golden Gate 26.1.6 is the current Community release.**
 
-[![Release](https://img.shields.io/badge/release-26.1.2-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.2)
+[![Release](https://img.shields.io/badge/release-26.1.6-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.6)
 
 [Status](#golden-gate-status) | [Edition comparison](#edition-comparison) | [Components](#components) | [Quick start](#quick-start) | [Nextcloud integration](#nextcloud-integration) | [License](#license)
 
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
-Inherited branding is temporary and pending removal.
+Required upstream copyright and licence notices are retained. See the
+26.2.4 known issue below for the current Planet Forbidden installer.
 
 This repository connects the build recipe with the source components needed to
 assemble Golden Gate. The container recipes are included as a separate,
@@ -31,25 +31,41 @@ optional component. Each component keeps its own upstream history and license.
 
 | Item | Current state |
 | --- | --- |
-| Published release | [`26.1.2` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.2), source and installer |
+| Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), installer and source |
+| Planet Forbidden installer | **26.2.4**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
+| Planet Forbidden source | [**26.2.5**](https://github.com/pi0n00r/genasis/releases/tag/26.2.5) is source only; no installer was published for that version |
+| Next Planet Forbidden installer | **26.2.7** is being prepared; see the [draft release notes](RELEASE-NOTES-26.2.7.md) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
-| Kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
+| Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
+| Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
 
-Golden Gate 26.1.2 includes the Kubernetes migration cleanup, OpenZFS
+Golden Gate 26.1.6 includes the Kubernetes migration cleanup, OpenZFS
 2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
-base. *Planet Forbidden* is an edition in development.
+base. This maintenance release includes the System > Shell repair, corrected
+interface branding, and Incus appliance identity. It is the **final planned
+26.1.x release**; a newly discovered serious security exploit may warrant a
+separately numbered emergency release. Published release images remain immutable.
+
+*Planet Forbidden* 26.2.4 is available through
+[Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
+for CAD 349 plus applicable tax. Its matching Corresponding Source, build
+instructions, licences and notices are provided at no additional charge.
+Paid installer images are delivered separately from GitHub.
+
+**26.2.4 known issue:** Update confirmation help text and translations retain
+inherited vendor wording, including “both TrueNAS Controllers”. The
+[26.2.5 source release](https://github.com/pi0n00r/genasis/releases/tag/26.2.5)
+contains initial corrections but no installer. The 26.2.7 installer is in
+preparation; its [draft notes](RELEASE-NOTES-26.2.7.md) describe the intended
+maintenance changes. Required upstream copyright and licence notices remain.
 
 ## Edition comparison
 
 The baseline is **TrueNAS Community Edition 25.04.2.6**, the source on which
 Golden Gate builds.
 
-[HexOS](https://hexos.com/) runs on a TrueNAS host, so its base components and
-advanced TrueNAS capabilities depend on the host's release and edition. "Host"
-in the HexOS column means the underlying TrueNAS system determines availability.
-HexOS also offers [simplified setup, curated apps and VMs, and Buddy
-Backup](https://hexos.com/features/), which the capability rows below do not
-compare.
+For a like-for-like comparison, the Community + HexOS column uses [HexOS
+installed on TrueNAS Community 25.04.2.6](https://docs.hexos.com/blog/2026-11-24-truenas-app-catalog/).
 
 For remote access to Golden Gate, choose a third-party option:
 
@@ -70,41 +86,44 @@ For remote access to Golden Gate, choose a third-party option:
 25.04 certificate-authority workflow, Netdata-backed reporting, and an optional
 Nextcloud install profile with a Debian 13 base.
 
-For most people, the free edition should be more than sufficient for
-everyday NAS work: storage and snapshots, file sharing, applications, and virtual
-machines. The *Planet Forbidden* column describes an edition in development, not a
-published installer.
+The free Community edition should be more than sufficient as a complete,
+unlimited and sovereign NAS solution: storage and snapshots, file sharing,
+applications, and virtual machines, with no arbitrary feature gates and a
+turnkey appliance for hosting Nextcloud.
 
-Please consider being a supporter for CAD 139 (~USD 99).
+Please consider being a [supporter](https://www.transcendspectrum.com/genasis-golden-gate/) for CAD 139 (~USD 99). The *Planet Forbidden*
+column describes the production-ready advanced edition, available for a one-time
+CAD 349 purchase (marketed as US$249) through the
+[official geNASis page](https://www.transcendspectrum.com/genasis-golden-gate/).
 
-| Capability | TrueNAS Community 25.04 | HexOS | Golden Gate | Golden Gate<br>*Planet Forbidden* |
+| Capability | TrueNAS Community 25.04 | Community<br>+ HexOS | Golden Gate | Golden Gate<br>*Planet Forbidden* |
 | --- | --- | --- | --- | --- |
-| Operating-system base | Debian 12 | Host | Debian 13 | Debian 13 |
-| OpenZFS | ✓ | Host | 2.3.9 | 2.4.5 |
-| Linux kernel | ✓ | Host | 6.12.113 | 6.12.113 |
-| Certificate authority | ✓ | Host | ✓ | ✓ |
-| Netdata-backed reporting | ✓ | Host | ✓ | ✓ |
-| SED command-line management | ✓ | Host | ✓ | ✓ |
-| SED web controls | ✗ | Host | ✓ | ✓ |
+| Operating-system base | Debian 12 | Debian 12 | Debian 13 | Debian 13 |
+| OpenZFS | ✓ | ✓ | 2.3.9 | 2.4.5 |
+| Linux kernel | ✓ | ✓ | 6.12.113 | 6.12.113 |
+| Certificate authority | ✓ | ✓ | ✓ | ✓ |
+| Netdata-backed reporting | ✓ | ✓ | ✓ | ✓ |
+| SED command-line management | ✓ | ✓ | ✓ | ✓ |
+| SED password settings in web interface[^sed-web] | ✗ | ✗ | ✓ | ✓ |
 | Nextcloud-oriented install option | ✗ | ✗ | ✓ | ✓ |
-| NFS over RDMA[^rdma-cards] | ✗ | Host | ✓ | ✓ |
-| Fibre Channel | ✗ | Host | ✗ | ✓ |
-| KMIP key management | ✗ | Host | ✗ | ✗ |
-| JBOF shelf management | ✗ | Host | ✗ | ✓ |
-| Model-specific enclosure and drive-bay controls | ✗ | Host | ✗ | ✗ |
-| HA failover and peer sync | ✗ | Host | ✗ | ✗ |
-| HA fencing and virtual IPs | ✗ | Host | ✗ | ✗ |
-| HA enclosure and drive-bay mapping | ✗ | Host | ✗ | ✗ |
-| HA peer alerts | ✗ | Host | ✗ | ✗ |
-| NVMe over Fabrics (TCP/RDMA) | ✗ | Host | ✗ | ✓ |
-| Remote access | Third-party options | HexOS Anywhere[^hexos-anywhere] | Third-party options | Third-party options |
-| Price | Free | [US$39/yr (4 drives); US$99/yr or US$299 once (unlimited)](https://hexos.com/pricing) | Free | US$249 planned |
+| NFS over RDMA[^rdma-cards] | ✗ | ✗ | ✓ | ✓ |
+| Fibre Channel | ✗ | ✗ | ✗ | ✓ |
+| JBOF shelf management | ✗ | ✗ | ✗ | ✓ |
+| NVMe over Fabrics (TCP/RDMA) | ✗ | ✗ | ✗ | ✓ |
+| Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free&nbsp;third&#8209;party<sup>*</sup> | Free&nbsp;third&#8209;party<sup>*</sup> |
+| Price | Free | US$299 | Free | CAD 349 (marketed as US$249) |
+
+[^sed-web]: Global SED password and ATA security-user settings, plus per-disk password and clear-password fields. Requires compatible self-encrypting drives; this does not imply support for every drive or all hardware-encryption operations.
 
 [^rdma-cards]: Requires RDMA-capable adapters at both the NAS and client. Examples are NVIDIA [ConnectX-4 Lx EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-4-lx-en-card.pdf) and [ConnectX-5 EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-5-en-card.pdf) (RoCE). Match port type, speed, and cabling at both ends.
 
-[^hexos-anywhere]: Included with HexOS annual plans; a [paid add-on for Lifetime](https://hexos.com/pricing/).
+[^truenas-connect]: [TrueNAS Connect requires TrueNAS 25.10.1 or later](https://connect.truenas.com/docs/tutorial/getting-started/) and is unavailable on the 25.04 baseline shown here.
 
-The *Planet Forbidden* edition is unpublished. In the matrix, ✓ means included and ✗ means absent. Upstream's
+[^hexos-anywhere]: [HexOS Anywhere](https://docs.hexos.com/features/remote-access) is an optional US$29/year per-server add-on for Lifetime. It is included with HexOS annual plans.
+
+\* Free third-party remote-access options include [NetBird](https://docs.netbird.io/get-started/install/truenas), [Tailscale](https://tailscale.com/pricing/), [Headscale](https://headscale.net/stable/usage/getting-started/), and [Pangolin](https://docs.pangolin.net/about/pangolin-cloud-vs-self-hosted). Free plans or self-hosted software are available; hosting and network costs may apply.
+
+In the matrix, ✓ means included and ✗ means absent. Upstream's
 [25.10 release notes](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalereleasenotes/)
 record the later removal of certificate-authority functionality; its
 [25.04 SED documentation](https://www.truenas.com/docs/scale/25.04/scaleuireference/systemsettings/advancedsettingsscreen/)
@@ -120,20 +139,44 @@ distinguishes Community command-line access from Enterprise web controls.
 | [Installer](https://github.com/pi0n00r/truenas-installer) | Installation paths, including the optional Nextcloud setting; its exact commit is pinned by the build recipe. |
 | [Container recipes](https://github.com/pi0n00r/containers) | Optional application recipes. This submodule is separate from the installer image. |
 
-The build recipe's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/28594fc0d7ea7ac817e4852fd3660e244b07551d/conf/fork-source-lock.toml)
+The build recipe's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/7bdecd0505645f1bb7a18558e53f2ae97bc18c80/conf/fork-source-lock.toml)
 records modified component revisions. Its shipped source manifest and
 revision check cover the other package sources. The two submodule commits in
 this repository are the top-level checkpoint; changing either requires an
 explicit commit here.
 
+## Community contributions
+
+**Community bug reports and pull requests are welcome, including fixes for
+Golden Gate 26.1.x.** Help us reproduce a problem, improve documentation, or
+contribute a focused fix.
+
+- [Report a bug](https://github.com/pi0n00r/genasis/issues/new) with the exact
+  release, relevant hardware, reproduction steps, and expected versus actual
+  behaviour. Remove passwords, keys, and personal information from logs.
+- Submit code fixes to the relevant [component repository](#components);
+  documentation fixes for this repository can be submitted as
+  [pull requests here](https://github.com/pi0n00r/genasis/compare). State the
+  affected release and include the checks or tests used to verify the fix.
+- If you are unsure where a fix belongs, open an issue here first.
+
+**26.1.6 remains the final planned, immutable 26.1.x release.** Community fixes
+may be reviewed and retained in source, and applied to 26.2 where relevant;
+accepting a contribution does not promise another 26.1 maintenance image.
+A newly discovered serious security exploit may warrant a separately numbered
+emergency release. Published images will not be silently replaced.
+
 ## Quick start
 
-Download both ISO parts and the checksum file from the [26.1.2 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.2). Join the parts and verify the image:
+Download both ISO parts and the checksum file from the [26.1.6 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), then join and verify them:
 
 ```sh
-cat genasis-goldengate-26.1.2.iso.part00 genasis-goldengate-26.1.2.iso.part01 > genasis-goldengate-26.1.2.iso
-printf "%s  %s\n" 00eddfa7f5a74cb94235be82e839efd167e07ff32e72dbfe7240585db821e5b8 genasis-goldengate-26.1.2.iso | sha256sum -c -
+cat genasis-goldengate-26.1.6.iso.part00 genasis-goldengate-26.1.6.iso.part01 > genasis-goldengate-26.1.6.iso
+grep "  genasis-goldengate-26.1.6.iso$" genasis-goldengate-26.1.6-SHA256SUMS.txt | sha256sum -c -
 ```
+
+For an existing installation, the same release provides a `.update` file and
+its checksum. Save a configuration backup before upgrading.
 
 The source build instructions follow.
 
@@ -141,11 +184,12 @@ The public ISO is the standard build. Supporters may request a CPU-optimized
 build from a limited selection, subject to hardware compatibility.
 
 Use a disposable Debian build VM. First read the
-[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/28594fc0d7ea7ac817e4852fd3660e244b07551d/README.md#build-environment), then:
+[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/README.md#build-environment), then:
 
 ```sh
 git clone https://github.com/pi0n00r/genasis.git
 cd genasis
+git checkout 26.1.6
 make checkout
 make verify
 ```
@@ -154,7 +198,7 @@ make verify
 verify` checks that the submodules are at their recorded commits, then checks
 the build recipe's fork payload and source revisions. Build commands and
 resource requirements are documented in the
-[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/28594fc0d7ea7ac817e4852fd3660e244b07551d/README.md#build-environment). No pool feature upgrade
+[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/README.md#build-environment). No pool feature upgrade
 is part of this workflow.
 
 ## Nextcloud integration
