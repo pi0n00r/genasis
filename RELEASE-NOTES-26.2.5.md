@@ -10,7 +10,7 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 **Draft release notes for 26.2.5.** Prepared for publication with the completed
 release through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/).
 
-## Planned maintenance changes
+## Maintenance changes
 
 - Correct inherited vendor wording in Update confirmation helptext and translations,
   including the “both TrueNAS Controllers” wording shipped in 26.2.4.
@@ -37,8 +37,7 @@ Corresponding Source download will be added before these notes are finalised.
 ## Recent versions
 
 - **26.2.5:** Planet Forbidden maintenance release described by these draft notes.
-- **26.2.4:** Previous Planet Forbidden release; residual interface/translation
-  branding is addressed by this update.
+- **26.2.4:** Contains residual interface and translation branding corrected in 26.2.5.
 - **26.2.3:** Fixed the blank System > Shell terminal. Its installer image was
   withdrawn and superseded; the historical source tag remains available.
 - **26.1.6:** Current free Community release and final planned 26.1.x release.
