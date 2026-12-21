@@ -108,7 +108,7 @@ CAD 349 purchase (marketed as US$249) through the
 | Fibre Channel | ✗ | ✗ | ✗ | ✓ |
 | JBOF shelf management | ✗ | ✗ | ✗ | ✓ |
 | NVMe over Fabrics (TCP/RDMA) | ✗ | ✗ | ✗ | ✓ |
-| Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free third-party<sup>*</sup> | Free third-party<sup>*</sup> |
+| Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free&nbsp;third&#8209;party<sup>*</sup> | Free&nbsp;third&#8209;party<sup>*</sup> |
 | Price | Free | US$299 | Free | CAD 349 (marketed as US$249) |
 
 [^sed-web]: Global SED password and ATA security-user settings, plus per-disk password and clear-password fields. Requires compatible self-encrypting drives; this does not imply support for every drive or all hardware-encryption operations.
