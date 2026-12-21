@@ -40,9 +40,13 @@ Corresponding Source download will be added after the accepted build.
 
 ## Recent versions
 
-- **26.2.5:** [Source-only maintenance release](https://github.com/pi0n00r/genasis/releases/tag/26.2.5); no installer was published.
+- **26.2.5:** [Source-only maintenance release][source-2625]; no installer
+  was published.
 - **26.2.4:** Most recent Planet Forbidden installer. Its Update help text and
   translations retain inherited vendor wording.
-- **26.1.6:** Current free [Community release](https://github.com/pi0n00r/genasis/releases/tag/26.1.6).
+- **26.1.6:** Current free [Community release][community-2616].
 
 geNASis is independent of iXsystems and the official TrueNAS project.
+
+[source-2625]: https://github.com/pi0n00r/genasis/releases/tag/26.2.5
+[community-2616]: https://github.com/pi0n00r/genasis/releases/tag/26.1.6
