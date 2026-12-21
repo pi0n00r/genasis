@@ -20,7 +20,8 @@ control. **Golden Gate 26.1.6 is the current Community release.**
 
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
-Inherited branding is temporary and pending removal.
+Required upstream copyright and licence notices are retained. See the
+version-specific known issue below for Planet Forbidden 26.2.4.
 
 This repository connects the build recipe with the source components needed to
 assemble Golden Gate. The container recipes are included as a separate,
@@ -34,11 +35,16 @@ optional component. Each component keeps its own upstream history and license.
 | Planet Forbidden release | **26.2.4**, available through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/); checkout is open |
 | Next Planet Forbidden maintenance release | **26.2.5 — unreleased**; see [draft release notes](RELEASE-NOTES-26.2.5.md) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
-| Kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
+| Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
+| Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
 
 Golden Gate 26.1.6 includes the Kubernetes migration cleanup, OpenZFS
 2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
-base. This maintenance release includes the System > Shell repair, corrected interface branding, and Incus appliance identity.
+base. This maintenance release includes the System > Shell repair, corrected
+interface branding, and Incus appliance identity. It is the **final planned
+26.1.x release**; a newly discovered serious security exploit may warrant a
+separately numbered emergency release. Published release images remain immutable.
+
 *Planet Forbidden* 26.2.4 is available through
 [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
 for CAD 349 plus applicable tax. Its matching Corresponding Source, build
@@ -83,12 +89,10 @@ unlimited and sovereign NAS solution: storage and snapshots, file sharing,
 applications, and virtual machines, with no arbitrary feature gates and a
 turnkey appliance for hosting Nextcloud.
 
-Please consider being a supporter for CAD 139 (~USD 99). The *Planet Forbidden*
+Please consider being a [supporter](https://www.transcendspectrum.com/genasis-golden-gate/) for CAD 139 (~USD 99). The *Planet Forbidden*
 column describes the production-ready advanced edition, available for a one-time
 CAD 349 purchase (marketed as US$249) through the
 [official geNASis page](https://www.transcendspectrum.com/genasis-golden-gate/).
-An illustrative comparison of selected source snapshots shows 7,829 added diff
-lines in middleware files and 12,591 in WebUI files.
 
 | Capability | TrueNAS Community 25.04 | Community<br>+ HexOS | Golden Gate | Golden Gate<br>*Planet Forbidden* |
 | --- | --- | --- | --- | --- |
@@ -147,6 +151,9 @@ Download both ISO parts and the checksum file from the [26.1.6 release](https://
 cat genasis-goldengate-26.1.6.iso.part00 genasis-goldengate-26.1.6.iso.part01 > genasis-goldengate-26.1.6.iso
 grep "  genasis-goldengate-26.1.6.iso$" genasis-goldengate-26.1.6-SHA256SUMS.txt | sha256sum -c -
 ```
+
+For an existing installation, the same release provides a `.update` file and
+its checksum. Save a configuration backup before upgrading.
 
 The source build instructions follow.
 
