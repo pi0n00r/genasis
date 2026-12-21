@@ -204,7 +204,7 @@ is part of this workflow.
 ## Nextcloud integration
 
 Want an AI assistant that can work with your Nextcloud files, contacts,
-calendars, tasks, notes, and Deck boards? [Bridgette](https://github.com/pi0n00r/bridgette-app)
+calendars, tasks, notes, and Deck boards? [Bridgette](https://github.com/pi0n00r/bridgette)
 adds the careful actions needed for jobs such as updating a contact without
 losing its photo, completing one recurring task without changing the series,
 or checking a whole folder instead of a short preview.
@@ -212,8 +212,8 @@ or checking a whole folder instead of a short preview.
 | Choose | Who it is for |
 | --- | --- |
 | [Bridgette App](https://apps.nextcloud.com/apps/bridgette) | Most people who already use Nextcloud Assistant. It runs inside Nextcloud; a separate, full MCP server is usually more than they need. |
-| [Bridgette 1.12.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases/tag/v1.12.21) | The **stable** standalone line for people who connect an assistant outside Nextcloud and prefer an established release. |
-| [Bridgette 2.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases/tag/v2.13.0) | The **current** standalone line for people who want its newer capabilities. |
+| [Bridgette 1.12.x (v1.12.25 source)](https://github.com/pi0n00r/bridgette/tree/v1.12.25) | The **stable** standalone line for people who connect an assistant outside Nextcloud and prefer an established release. |
+| [Bridgette 2.x (v2.16.1 source)](https://github.com/pi0n00r/bridgette/tree/v2.16.1) | The **current** standalone line for people who want its newer capabilities. |
 
 The standalone lines offer **Personal Edition (PE)** for one person's account
 and **Multi-user Edition (MU)** for a household or team where each person uses
