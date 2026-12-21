@@ -21,7 +21,8 @@ control. **Golden Gate 26.1.6 is the current Community release.**
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
 Required upstream copyright and licence notices are retained. See the
-26.2.4 known issue below for the current Planet Forbidden installer.
+[26.2.8 release notes](RELEASE-NOTES-26.2.8.md) for the current
+Planet Forbidden maintenance update.
 
 This repository connects the build recipe with the source components needed to
 assemble Golden Gate. The container recipes are included as a separate,
