@@ -14,14 +14,14 @@ baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
 control. **Golden Gate 26.1.6 is the current Community release.**
 
-[![Release](https://img.shields.io/badge/release-26.1.6-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.6)
+[![Release](https://img.shields.io/badge/release-26.1.7.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1)
 
 [Status](#golden-gate-status) | [Edition comparison](#edition-comparison) | [Components](#components) | [Quick start](#quick-start) | [Nextcloud integration](#nextcloud-integration) | [License](#license)
 
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
 Required upstream copyright and licence notices are retained. See the
-[26.2.8 release notes](RELEASE-NOTES-26.2.8.md) for the current
+[26.2.8.1 release notes](RELEASE-NOTES-26.2.8.1.md) for the current
 Planet Forbidden maintenance update.
 
 This repository connects the build recipe with the source components needed to
@@ -32,7 +32,7 @@ optional component. Each component keeps its own upstream history and license.
 
 | Item | Current state |
 | --- | --- |
-| Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), installer and source |
+| Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
 | Planet Forbidden installer | **26.2.8.1**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
@@ -46,12 +46,6 @@ serious security exploit may warrant a separately numbered emergency release.
 for CAD 349 plus applicable tax. Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
-
-**Maintenance:** 26.2.7 corrected inherited interface wording and console
-administrator handling. 26.2.8 fixes FTP startup by loading ProFTPD's required
-transfer module before its transfer directives. See the
-[26.2.8 release notes](RELEASE-NOTES-26.2.8.md). Required upstream copyright
-and licence notices remain.
 
 ## Edition comparison
 
@@ -151,19 +145,19 @@ contribute a focused fix.
   affected release and include the checks or tests used to verify the fix.
 - If you are unsure where a fix belongs, open an issue here first.
 
-**26.1.6 remains the final planned, immutable 26.1.x release.** Community fixes
-may be reviewed and retained in source, and applied to 26.2 where relevant;
-accepting a contribution does not promise another 26.1 maintenance image.
+**26.1.7.1 remains the final planned release.** Community fixes
+may be reviewed and retained in source, possibly applied to 26.1
+and 26.2 where relevant.
 A newly discovered serious security exploit may warrant a separately numbered
-emergency release. Published images will not be silently replaced.
+emergency release.
 
 ## Quick start
 
-Download both ISO parts and the checksum file from the [26.1.6 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), then join and verify them:
+Download both ISO parts and the checksum file from the [26.1.7.1 release](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), then join and verify them:
 
 ```sh
-cat genasis-goldengate-26.1.6.iso.part00 genasis-goldengate-26.1.6.iso.part01 > genasis-goldengate-26.1.6.iso
-grep "  genasis-goldengate-26.1.6.iso$" genasis-goldengate-26.1.6-SHA256SUMS.txt | sha256sum -c -
+cat genasis-goldengate-26.1.7.1.iso.part00 genasis-goldengate-26.1.7.1.iso.part01 > genasis-goldengate-26.1.7.1.iso
+grep "  genasis-goldengate-26.1.7.1.iso$" genasis-goldengate-26.1.7.1-SHA256SUMS.txt | sha256sum -c -
 ```
 
 For an existing installation, the same release provides a `.update` file and
@@ -174,13 +168,13 @@ The source build instructions follow.
 The public ISO is the standard build. Supporters may request a CPU-optimized
 build from a limited selection, subject to hardware compatibility.
 
-Use a disposable Debian build VM. First read the
+Read the
 [build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/README.md#build-environment), then:
 
 ```sh
 git clone https://github.com/pi0n00r/genasis.git
 cd genasis
-git checkout 26.1.6
+git checkout 26.1.7.1
 make checkout
 make verify
 ```
