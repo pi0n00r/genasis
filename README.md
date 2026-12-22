@@ -33,21 +33,15 @@ optional component. Each component keeps its own upstream history and license.
 | Item | Current state |
 | --- | --- |
 | Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.6), installer and source |
-| Planet Forbidden installer | **26.2.8**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
-| Earlier Planet Forbidden source release | [**26.2.5**](https://github.com/pi0n00r/genasis/releases/tag/26.2.5) is source only; no installer was published for that version |
-| Current Planet Forbidden maintenance notes | [**26.2.8: FTP startup correction**](RELEASE-NOTES-26.2.8.md) |
+| Planet Forbidden installer | **26.2.8.1**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
 
-Golden Gate 26.1.6 includes the Kubernetes migration cleanup, OpenZFS
-2.3.9, NVIDIA's 580.173.02 open kernel module build path, and a Debian 13
-base. This maintenance release includes the System > Shell repair, corrected
-interface branding, and Incus appliance identity. It is the **final planned
-26.1.x release**; a newly discovered serious security exploit may warrant a
-separately numbered emergency release. Published release images remain immutable.
+Golden Gate 26.1.7.1 is the **final planned 26.1.x release**; a newly discovered
+serious security exploit may warrant a separately numbered emergency release.
 
-*Planet Forbidden* 26.2.8 is available through
+*Planet Forbidden* 26.2.8.1 is available through
 [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
 for CAD 349 plus applicable tax. Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
@@ -60,9 +54,6 @@ transfer module before its transfer directives. See the
 and licence notices remain.
 
 ## Edition comparison
-
-The baseline is **TrueNAS Community Edition 25.04.2.6**, the source on which
-Golden Gate builds.
 
 For a like-for-like comparison, the Community + HexOS column uses [HexOS
 installed on TrueNAS Community 25.04.2.6](https://docs.hexos.com/blog/2026-11-24-truenas-app-catalog/).
