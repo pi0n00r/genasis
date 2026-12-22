@@ -169,7 +169,7 @@ The public ISO is the standard build. Supporters may request a CPU-optimized
 build from a limited selection, subject to hardware compatibility.
 
 Read the
-[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/README.md#build-environment), then:
+[build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/3910aa8d8e475ef163b3ca22f7bf12f191cf139c/README.md#build-environment), then:
 
 ```sh
 git clone https://github.com/pi0n00r/genasis.git
@@ -183,7 +183,7 @@ make verify
 verify` checks that the submodules are at their recorded commits, then checks
 the build recipe's fork payload and source revisions. Build commands and
 resource requirements are documented in the
-[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/README.md#build-environment). No pool feature upgrade
+[build recipe](https://github.com/pi0n00r/truenas-scale-build/blob/3910aa8d8e475ef163b3ca22f7bf12f191cf139c/README.md#build-environment). No pool feature upgrade
 is part of this workflow.
 
 ## Nextcloud integration
