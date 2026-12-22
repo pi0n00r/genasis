@@ -21,3 +21,10 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 ## Versioning
 
 The 26.1.x and 26.2.x lines receive bug fixes only. Each bug-fix release advances the patch number. New capabilities begin with 26.3.0.
+
+## Parked for 26.3
+
+- **First provider: Backblaze B2 Cloud Backup.** Add B2 through the existing S3-compatible Cloud Backup path, keeping Cloud Backup Tasks separate from Cloud Sync Tasks. This is feature work, not a 26.2.x patch. Use existing NAS Cloud Sync tasks and PVE rclone remotes as configuration references, not as a request to modify or migrate live jobs.
+- **Configuration boundary:** Existing sync tasks demonstrate B2 credentials, push/copy/sync modes, scheduling, chunk size, fast-list, and encryption choices. Existing PVE rclone remotes use the native B2 backend and `hard_delete=true`. These are not Cloud Backup repositories. Verify the B2 S3 endpoint, region, and appropriately scoped application-key permissions independently; use a distinct repository prefix, and do not inherit rclone deletion behavior as backup retention policy or copy credentials into source, tests, logs, or release artifacts.
+- **Provider guidance and acceptance:** Follow [Backblaze's TrueNAS B2 integration guide](https://www.backblaze.com/docs/cloud-storage-integrate-truenas-with-backblaze-b2) for bucket privacy, application-key scope, credential verification, task scheduling, chunk/fast-list tradeoffs, and optional encryption. Its documented Cloud Sync workflow is reference material, not proof of Cloud Backup compatibility. Qualify a disposable B2 repository with backup, list, restore, retention, and failure/retry tests before enabling any production task.
+- **Later consideration: Cloudflare R2.** Do not schedule R2 as part of the first provider; its configuration and operation have not been established on this fleet.
