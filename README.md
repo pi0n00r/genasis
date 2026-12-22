@@ -12,7 +12,7 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 Golden Gate uses TrueNAS Community Edition 25.04.2.6 as its primary source
 baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
-control. **Golden Gate 26.1.6 is the current Community release.**
+control. **Golden Gate 26.1.7.1 is the current Community release.**
 
 [![Release](https://img.shields.io/badge/release-26.1.7.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1)
 
@@ -32,7 +32,7 @@ optional component. Each component keeps its own upstream history and license.
 
 | Item | Current state |
 | --- | --- |
-| Community release | [`26.1.6` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
+| Community release | [`26.1.7.1` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
 | Planet Forbidden installer | **26.2.8.1**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
