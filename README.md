@@ -21,7 +21,7 @@ control. **Golden Gate 26.1.7.1 is the current Community release.**
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
 Required upstream copyright and licence notices are retained. See the
-[26.2.8.1 release notes](RELEASE-NOTES-26.2.8.1.md) for the current
+[26.2.9 release notes](https://github.com/pi0n00r/genasis/releases/tag/26.2.9) for the current
 Planet Forbidden maintenance update.
 
 This repository connects the build recipe with the source components needed to
@@ -33,7 +33,8 @@ optional component. Each component keeps its own upstream history and license.
 | Item | Current state |
 | --- | --- |
 | Community release | [`26.1.7.1` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
-| Planet Forbidden installer | **26.2.8.1**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
+| Planet Forbidden installer | **26.2.9**; see [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) for availability |
+| Next Planet Forbidden update | **26.2.10.1** is built but remains under release qualification; no public installer or updater is claimed yet |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
@@ -41,9 +42,9 @@ optional component. Each component keeps its own upstream history and license.
 Golden Gate 26.1.7.1 is the **final planned 26.1.x release**; a newly discovered
 serious security exploit may warrant a separately numbered emergency release.
 
-*Planet Forbidden* 26.2.8.1 is available through
-[Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/)
-for CAD 349 plus applicable tax. Its matching Corresponding Source, build
+*Planet Forbidden* 26.2.9 is delivered through
+[Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/).
+Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
 
