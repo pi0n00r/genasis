@@ -88,8 +88,8 @@ CAD 349 purchase (marketed as US$249) through the
 | Linux kernel | ✓ | ✓ | 6.12.113 | 6.12.113 |
 | Certificate authority | ✓ | ✓ | ✓ | ✓ |
 | Netdata-backed reporting | ✓ | ✓ | ✓ | ✓ |
-| SED command-line management | ✓ | ✓ | ✓ | ✓ |
-| SED password settings in web interface[^sed-web] | ✗ | ✗ | ✓ | ✓ |
+| SED management through the command line | ✓ | ✓ | ✓ | ✓ |
+| SED password configuration directly in the web interface[^sed-web] | ✗ | ✗ | ✓ | ✓ |
 | Nextcloud-oriented install option | ✗ | ✗ | ✓ | ✓ |
 | NFS over RDMA[^rdma-cards] | ✗ | ✗ | ✓ | ✓ |
 | Fibre Channel | ✗ | ✗ | ✗ | ✓ |
@@ -98,7 +98,7 @@ CAD 349 purchase (marketed as US$249) through the
 | Remote access | Third-party [^truenas-connect] | US$29/year[^hexos-anywhere] | Free&nbsp;third&#8209;party<sup>*</sup> | Free&nbsp;third&#8209;party<sup>*</sup> |
 | Price | Free | US$299 | Free | CAD 349 (marketed as US$249) |
 
-[^sed-web]: Global SED password and ATA security-user settings, plus per-disk password and clear-password fields. Requires compatible self-encrypting drives; this does not imply support for every drive or all hardware-encryption operations.
+[^sed-web]: Both geNASis editions expose global SED password and ATA security-user settings, plus per-disk password and clear-password fields. The ✗ entries refer to initial web-based configuration on the TrueNAS Community 25.04 baseline, including when used with HexOS; command-line management remains available. Upstream can display web controls when SED passwords are already configured. Requires compatible self-encrypting drives; available operations depend on the drive.
 
 [^rdma-cards]: Requires RDMA-capable adapters at both the NAS and client. Examples are NVIDIA [ConnectX-4 Lx EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-4-lx-en-card.pdf) and [ConnectX-5 EN](https://network.nvidia.com/sites/default/files/doc-2020/pb-connectx-5-en-card.pdf) (RoCE). Match port type, speed, and cabling at both ends.
 
