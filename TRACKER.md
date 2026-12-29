@@ -28,9 +28,11 @@ Storj retained, safer restic dry runs, and restored native Linux NFSv4 ACLs.
 The delivered 26.2.10.1 installer and updater remain available while the new
 image completes qualification. See the [26.2 ACL erratum](https://github.com/pi0n00r/genasis/issues/20).
 
-- Middleware: `26360a494c74742d2cca73989bd02827e747cda7`.
+- Middleware: `fec792af1f391995888503689a0b41302122aa93`.
 - WebUI: `b906cc4189f5cdf192b07241005e617327b6e124`.
 - The recorded `scale-build` gitlink selects the integrated 26.3 recipe.
+- Administrator-home packaging preserves private account ownership; source,
+  package-archive and installed-image checks enforce the ownership and mode.
 - B2 uses an existing private bucket, explicit S3 endpoint and distinct restic
   repository prefix. Existing Cloud Sync tasks retain their configuration.
 - Qualification covers backup, restore, retention, provider switching, native
