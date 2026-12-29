@@ -15,30 +15,18 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/genasis
 | [`26.1.0`](https://github.com/pi0n00r/genasis/releases/tag/26.1.0) | Community edition; Debian 13 operating-system base, NFS over RDMA | Source release; installer asset withdrawn |
 | [`26.1.1`](https://github.com/pi0n00r/genasis/releases/tag/26.1.1) | Golden Gate bug fixes | Source and installer release; see ACL erratum |
 | [`26.1.2`](https://github.com/pi0n00r/genasis/releases/tag/26.1.2) | Corrected Nextcloud rsync ACL handling | Historical Community source and installer release |
-| `26.2.0` | <em>Planet Forbidden</em> Edition; OpenZFS 2.4.5; carries forward the 26.1 baseline. The [edition comparison](README.md#edition-comparison) identifies capabilities included or absent. | In development; no installer published |
+| [`26.1.7.1`](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1) | Current Community edition | Source and installer release |
+| [`26.2.10.1`](https://github.com/pi0n00r/genasis/releases/tag/26.2.10.1) | Historical Planet Forbidden release with the geNASis app catalog | Superseded; see [ACL erratum](https://github.com/pi0n00r/genasis/issues/20) |
+| [`26.3`](https://github.com/pi0n00r/genasis/releases/tag/26.3) | Planet Forbidden: native NFSv4 ACLs, Backblaze B2 Cloud Backups and service-startup correction | Released; installer and updater verified in delivery staging |
+
+## Current release
+
+[26.3 Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.3) is the current Planet Forbidden source release. Its ISO and updater have been built and independently verified in the private delivery staging area. The release notes give the exact filenames, byte counts and SHA-256 values. Installer and updater availability is through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/).
+
+The selected recipe is [`83863fe56c4c9b7820d30344fb63955930f36a0d`](https://github.com/pi0n00r/truenas-scale-build/tree/83863fe56c4c9b7820d30344fb63955930f36a0d). Its final image audit classified all recorded findings with zero unresolved entries. Installed image, upgrade and Backblaze B2 acceptance remain separate release follow-up checks.
+
+The parallel `nc/26-2-10-2-native-acl` recipe branch remains source-only.
 
 ## Versioning
 
-The 26.1.x and 26.2.x lines receive bug fixes only. Each bug-fix release advances the patch number. New capabilities begin with 26.3.
-
-## 26.3 source and qualification
-
-26.3 is the selected feature release: Backblaze B2 first in Cloud Backup,
-Storj retained, safer restic dry runs, and restored native Linux NFSv4 ACLs.
-The delivered 26.2.10.1 installer and updater remain available while the new
-image completes qualification. See the [26.2 ACL erratum](https://github.com/pi0n00r/genasis/issues/20).
-
-- Middleware: `fec792af1f391995888503689a0b41302122aa93`.
-- WebUI: `b906cc4189f5cdf192b07241005e617327b6e124`.
-- The recorded `scale-build` gitlink selects the integrated 26.3 recipe.
-- Administrator-home packaging preserves private account ownership; source,
-  package-archive and installed-image checks enforce the ownership and mode.
-- B2 uses an existing private bucket, explicit S3 endpoint and distinct restic
-  repository prefix. Existing Cloud Sync tasks retain their configuration.
-- Qualification covers backup, restore, retention, provider switching, native
-  ACL enforcement, installation and upgrade. The source checkpoints are not
-  installed acceptance receipts.
-- The parallel `nc/26-2-10-2-native-acl` recipe branch is source-only; all
-  binary release work targets 26.3.
-
-Cloudflare R2 remains a later provider consideration.
+26.1.x is the Community maintenance line. 26.2.x was the previous Planet Forbidden maintenance line. New capabilities begin with 26.3.
