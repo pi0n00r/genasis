@@ -155,9 +155,9 @@ contribute a focused fix.
   affected release and include the checks or tests used to verify the fix.
 - If you are unsure where a fix belongs, open an issue here first.
 
-**26.1.7.1 remains the final planned release.** Community fixes
-may be reviewed and retained in source, possibly applied to 26.1
-and 26.2 where relevant.
+**26.1.7.1 remains the final planned Community release.** Community fixes
+may be reviewed, retained in source and applied to maintained branches
+where relevant.
 A newly discovered serious security exploit may warrant a separately numbered
 emergency release.
 
