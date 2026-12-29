@@ -14,7 +14,8 @@ baseline, with selected newer components and geNASis changes. It carries forward
 management capabilities while keeping source and build inputs under independent
 control. **Golden Gate 26.1.7.1 is the current Community release.**
 
-[![Release](https://img.shields.io/badge/release-26.1.7.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1)
+[![Community](https://img.shields.io/badge/Community-26.1.7.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1)
+[![Planet Forbidden](https://img.shields.io/badge/Planet_Forbidden-26.2.10.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.2.10.1)
 
 [Status](#golden-gate-status) | [Edition comparison](#edition-comparison) | [Components](#components) | [Quick start](#quick-start) | [Nextcloud integration](#nextcloud-integration) | [License](#license)
 
@@ -34,6 +35,8 @@ optional component. Each component keeps its own upstream history and license.
 | --- | --- |
 | Community release | [`26.1.7.1` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
 | Planet Forbidden installer and updater | **26.2.10.1**; delivered through [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) |
+| Next release | **26.3**; ISO and updater built, with final release verification in progress |
+| geNASis Nextcloud 34 catalog package | **1.2.8**, Nextcloud **34.0.7**, in `stable/genasis-nextcloud34`; [published package and installation notes](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.8) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
@@ -46,6 +49,14 @@ serious security exploit may warrant a separately numbered emergency release.
 Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
 Paid installer images are delivered separately from GitHub.
+
+**NFSv4 ACL erratum:** Planet Forbidden 26.2.x through 26.2.10.1 is covered
+by the [published ACL erratum](https://github.com/pi0n00r/genasis/issues/20).
+Review its dataset-permission guidance before changing ACL settings. The
+26.3 release work combines native NFSv4 ACL restoration with Backblaze B2
+support in restic Cloud Backup. Follow the
+[26.3 source branch](https://github.com/pi0n00r/genasis/tree/nc/26-3-source)
+and [release page](https://github.com/pi0n00r/genasis/releases) for publication.
 
 ## Edition comparison
 
@@ -74,7 +85,7 @@ Nextcloud install profile with a Debian 13 base.
 The free Community edition should be more than sufficient as a complete,
 unlimited and sovereign NAS solution: storage and snapshots, file sharing,
 applications, and virtual machines, with no arbitrary feature gates and a
-turnkey appliance for hosting Nextcloud.
+Nextcloud-oriented installation profile.
 
 Please consider being a [supporter](https://www.transcendspectrum.com/genasis-golden-gate/) for CAD 139 (~USD 99). The *Planet Forbidden*
 column describes the production-ready advanced edition, available for a one-time
@@ -124,7 +135,7 @@ distinguishes Community command-line access from Enterprise web controls.
 | [Installer](https://github.com/pi0n00r/truenas-installer) | Installation paths, including the optional Nextcloud setting; its exact commit is pinned by the build recipe. |
 | [Container recipes](https://github.com/pi0n00r/containers) | Optional application recipes. This submodule is separate from the installer image. |
 
-The build recipe's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/7957a7cf287bf76bf9eb660815e9740ddeffef0d/conf/fork-source-lock.toml)
+The current Planet Forbidden release's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/3ab1d7a4709b8d6dad04488452ad22084142f030/conf/fork-source-lock.toml)
 records modified component revisions. Its shipped source manifest and
 revision check cover the other package sources. The two submodule commits in
 this repository are the top-level checkpoint; changing either requires an
@@ -165,8 +176,8 @@ its checksum. Save a configuration backup before upgrading.
 
 The source build instructions follow.
 
-The public ISO is the standard build. Supporters may request a CPU-optimized
-build from a limited selection, subject to hardware compatibility.
+Release images use the generic x86-64 build profile. CPU-optimized builds
+are separate, explicitly selected builds, subject to hardware compatibility.
 
 Read the
 [build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/3910aa8d8e475ef163b3ca22f7bf12f191cf139c/README.md#build-environment), then:
@@ -188,6 +199,26 @@ is part of this workflow.
 
 ## Nextcloud integration
 
+### Nextcloud 34 from the geNASis catalog
+
+Planet Forbidden 26.2.10.1 includes the general geNASis app catalog, available
+through the [apps.genasis.ca Git origin](https://apps.genasis.ca). In
+**Apps > Discover**, select the **stable** train and find **geNASis Nextcloud
+34**. Its package identity is `stable/genasis-nextcloud34`, distinct from
+`stable/nextcloud`. [Chart 1.2.8](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.8)
+packages Nextcloud 34.0.7 and provides the installation options and source.
+
+The catalog's **Installed** badge identifies an installed catalog package;
+the displayed **1.2.8** is its chart version. Use **Apps > Installed** to
+check the running instance and available updates. Existing custom Nextcloud
+installations use a backed-up, verified migration that preserves the app's
+data, database, configuration, volumes and integration settings.
+
+PHP-app provisioning and Context Agent registration remain separate
+configuration steps described in the package release notes.
+
+### Bridgette
+
 Want an AI assistant that can work with your Nextcloud files, contacts,
 calendars, tasks, notes, and Deck boards? [Bridgette](https://github.com/pi0n00r/bridgette)
 adds the careful actions needed for jobs such as updating a contact without
@@ -197,8 +228,8 @@ or checking a whole folder instead of a short preview.
 | Choose | Who it is for |
 | --- | --- |
 | [Bridgette App](https://apps.nextcloud.com/apps/bridgette) | Most people who already use Nextcloud Assistant. It runs inside Nextcloud; a separate, full MCP server is usually more than they need. |
-| [Bridgette 1.12.x (v1.12.25 source)](https://github.com/pi0n00r/bridgette/tree/v1.12.25) | The **stable** standalone line for people who connect an assistant outside Nextcloud and prefer an established release. |
-| [Bridgette 2.x (v2.16.1 source)](https://github.com/pi0n00r/bridgette/tree/v2.16.1) | The **current** standalone line for people who want its newer capabilities. |
+| [Bridgette 1.12.x (v1.12.27 release)](https://github.com/pi0n00r/bridgette/releases/tag/v1.12.27) | The **stable** standalone line for people who connect an assistant outside Nextcloud and prefer an established release. |
+| [Bridgette 2.x (v2.18.0 release)](https://github.com/pi0n00r/bridgette/releases/tag/v2.18.0) | The **current** standalone line for people who want its newer capabilities. |
 
 The standalone lines offer **Personal Edition (PE)** for one person's account
 and **Multi-user Edition (MU)** for a household or team where each person uses
@@ -206,12 +237,18 @@ their own account. MU in the current 2.x line is community supported.
 Bridgette is a separate Nextcloud integration; this storage build does not
 install it.
 
+### Optimize for Nextcloud
+
 Golden Gate's **Optimize for Nextcloud** choice is for a fresh installation
 whose user home folders are owned by Nextcloud. That ownership can stop SSH
 key sign-in under the usual ownership checks. The choice relaxes those checks
 and defaults to **No**. It is also available as `--nextcloud` for scripted
 installation. Golden Gate's NFS defaults apply to every installation,
 regardless of this choice.
+
+On eligible fresh Planet Forbidden installations, a dismissible
+**Review Nextcloud 34 in Applications** notice opens the catalog so the
+operator can review the package and choose to install it.
 
 ## License
 
