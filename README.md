@@ -15,14 +15,14 @@ management capabilities while keeping source and build inputs under independent
 control. **Golden Gate 26.1.7.1 is the current Community release.**
 
 [![Community](https://img.shields.io/badge/Community-26.1.7.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1)
-[![Planet Forbidden](https://img.shields.io/badge/Planet_Forbidden-26.3-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.3)
+[![Planet Forbidden](https://img.shields.io/badge/Planet_Forbidden-26.3.1-blue)](https://github.com/pi0n00r/genasis/releases/tag/26.3.1)
 
 [Status](#golden-gate-status) | [Edition comparison](#edition-comparison) | [Components](#components) | [Quick start](#quick-start) | [Nextcloud integration](#nextcloud-integration) | [License](#license)
 
 geNASis is not affiliated with, endorsed by, or supported by iXsystems or the
 official TrueNAS project. References to TrueNAS identify source provenance.
 Required upstream copyright and licence notices are retained. See the
-[26.3 release notes](https://github.com/pi0n00r/genasis/releases/tag/26.3) for the current
+[26.3.1 release notes](https://github.com/pi0n00r/genasis/releases/tag/26.3.1) for the current
 Planet Forbidden release.
 
 This repository connects the build recipe with the source components needed to
@@ -34,8 +34,8 @@ optional component. Each component keeps its own upstream history and license.
 | Item | Current state |
 | --- | --- |
 | Community release | [`26.1.7.1` Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.1.7.1), installer and source |
-| Planet Forbidden installer and updater | **[26.3 Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.3)**; [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) |
-| geNASis Nextcloud 34 catalog package | **1.2.8**, Nextcloud **34.0.7**, in `stable/genasis-nextcloud34`; [published package and installation notes](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.8) |
+| Planet Forbidden installer and updater | **[26.3.1 Golden Gate](https://github.com/pi0n00r/genasis/releases/tag/26.3.1)**; [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/) |
+| geNASis Nextcloud 34 catalog package | **1.2.10**, Nextcloud **34.0.7**, in `stable/genasis-nextcloud34`; [published package and installation notes](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.10) |
 | Primary source baseline | TrueNAS Community Edition 25.04.2.6, with selected newer components |
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
@@ -43,7 +43,7 @@ optional component. Each component keeps its own upstream history and license.
 Golden Gate 26.1.7.1 is the **final planned 26.1.x release**; a newly discovered
 serious security exploit may warrant a separately numbered emergency release.
 
-For the *Planet Forbidden* 26.3 installer and updater, use
+For the *Planet Forbidden* 26.3.1 installer and updater, use
 [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/).
 Its matching Corresponding Source, build
 instructions, licences and notices are provided at no additional charge.
@@ -134,9 +134,11 @@ distinguishes Community command-line access from Enterprise web controls.
 | [Installer](https://github.com/pi0n00r/truenas-installer) | Installation paths, including the optional Nextcloud setting; its exact commit is pinned by the build recipe. |
 | [Container recipes](https://github.com/pi0n00r/containers) | Optional application recipes. This submodule is separate from the installer image. |
 
-The 26.3 image build's [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/f15853a65bb568d7d7462c5f5a246acb7afb3b79/conf/fork-source-lock.toml)
-records modified component revisions. Its shipped source manifest and
-revision check cover the other package sources. The two submodule commits in
+The 26.3.1 [fork source lock](https://github.com/pi0n00r/truenas-scale-build/blob/e1ea8093e4a903f56ae18dde0e0dd6f061462e05/conf/fork-source-lock.toml)
+records selected component revisions. The [26.3.1 release notes](https://github.com/pi0n00r/genasis/releases/tag/26.3.1)
+distinguish the built recipe from its later policy-only audit correction;
+the ISO bytes did not change. The source manifest and revision check cover
+the other package sources. The two submodule commits in
 this repository are the top-level checkpoint; changing either requires an
 explicit commit here.
 
@@ -173,10 +175,9 @@ grep "  genasis-goldengate-26.1.7.1.iso$" genasis-goldengate-26.1.7.1-SHA256SUMS
 For an existing installation, the same release provides a `.update` file and
 its checksum. Save a configuration backup before upgrading.
 
-The source build instructions follow.
-
-Release images use the generic x86-64 build profile. CPU-optimized builds
-are separate, explicitly selected builds, subject to hardware compatibility.
+The Community source build instructions follow. Its image uses the generic
+x86-64 build profile. Planet Forbidden 26.3.1 has a [C3758-class CPU minimum](https://github.com/pi0n00r/genasis/releases/tag/26.3.1);
+check the processor or VM-exposed features before installing.
 
 Read the
 [build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/3910aa8d8e475ef163b3ca22f7bf12f191cf139c/README.md#build-environment), then:
@@ -200,15 +201,15 @@ is part of this workflow.
 
 ### Nextcloud 34 from the geNASis catalog
 
-Planet Forbidden 26.3 includes the general geNASis app catalog, available
+Planet Forbidden 26.3.1 includes the general geNASis app catalog, available
 through the [apps.genasis.ca Git origin](https://apps.genasis.ca). In
 **Apps > Discover**, select the **stable** train and find **geNASis Nextcloud
 34**. Its package identity is `stable/genasis-nextcloud34`, distinct from
-`stable/nextcloud`. [Chart 1.2.8](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.8)
+`stable/nextcloud`. [Chart 1.2.10](https://github.com/pi0n00r/genasis-apps/releases/tag/genasis-nextcloud34-chart-1.2.10)
 packages Nextcloud 34.0.7 and provides the installation options and source.
 
 The catalog's **Installed** badge identifies an installed catalog package;
-the displayed **1.2.8** is its chart version. Use **Apps > Installed** to
+the displayed version is its chart version. Use **Apps > Installed** to
 check the running instance and available updates. Existing custom Nextcloud
 installations use a backed-up, verified migration that preserves the app's
 data, database, configuration, volumes and integration settings.
