@@ -40,6 +40,22 @@ optional component. Each component keeps its own upstream history and license.
 | Community kernel and storage | Linux 6.12.113 and OpenZFS 2.3.9 |
 | Planet Forbidden kernel and storage | Linux 6.12.113 and OpenZFS 2.4.5 |
 
+### 26.3.1 candidate CPU minimum
+
+The 26.3.1 installer and updater are being built for **64-bit x86 processors
+with at least the instruction features of an Intel Atom C3758**. Concrete
+examples are a [TrueNAS Mini R with its C3758](https://www.truenas.com/truenas-mini/)
+and an [11th-generation Intel Core i3-1115G4](https://www.intel.com/content/www/us/en/products/sku/208652/intel-core-i31115g4-processor-6m-cache-up-to-4-10-ghz/specifications.html)
+(Tiger Lake). The i3 example is based on published CPU features; it has not
+undergone appliance installation testing. A virtual machine must expose the
+required processor features to its guest. **Do not infer compatibility from
+"64-bit" or "x86-64-v2" alone.** This build does not require AVX2 or
+x86-64-v3. The exact [compiler feature set](https://gcc.gnu.org/onlinedocs/gcc/x86-Options.html)
+is documented with the build recipe.
+
+This is the 26.3.1 candidate requirement; the published 26.3 download retains
+its own release requirements until the replacement is qualified and published.
+
 Golden Gate 26.1.7.1 is the **final planned 26.1.x release**; a newly discovered
 serious security exploit may warrant a separately numbered emergency release.
 
@@ -175,8 +191,9 @@ its checksum. Save a configuration backup before upgrading.
 
 The source build instructions follow.
 
-Release images use the generic x86-64 build profile. CPU-optimized builds
-are separate, explicitly selected builds, subject to hardware compatibility.
+The published 26.3 release used the generic x86-64 build profile. The
+26.3.1 candidate explicitly selects the CPU minimum above; other CPU-targeted
+builds require their own artifact identity and hardware compatibility review.
 
 Read the
 [build prerequisites](https://github.com/pi0n00r/truenas-scale-build/blob/3910aa8d8e475ef163b3ca22f7bf12f191cf139c/README.md#build-environment), then:
